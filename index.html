@@ -43,7 +43,7 @@ nav .cta{background:var(--coral);color:#fff;text-decoration:none;border-radius:9
 
 /* hero */
 .hero{position:relative;height:min(78vh,760px);min-height:440px;color:#fff;display:flex;align-items:flex-end}
-.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 60%}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 62%}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(6,24,32,.78),rgba(6,24,32,0) 60%)}
 .hero .wrap{position:relative;z-index:1;width:100%;padding:0 max(5vw,16px) clamp(32px,6vw,72px)}
 .hero h1{font-size:clamp(44px,8vw,96px);margin:0 0 .15em}
@@ -140,7 +140,7 @@ footer{padding:28px max(5vw,16px);font-size:14px;color:var(--soft);display:flex;
 </nav>
 
 <header class="hero" id="top">
-  <img src="img/01.jpg" alt="Sunset over Lover's Lake from the private dock">
+  <img src="img/05.jpg" alt="Deck with lounge chairs under the trees, looking out to Lover's Lake">
   <div class="wrap">
     <h1>Heron Haven</h1>
     <p>A lakefront family home on Lover's Lake in Chatham, Cape Cod, with its own dock and sandy beach.</p>
@@ -209,7 +209,7 @@ footer{padding:28px max(5vw,16px);font-size:14px;color:var(--soft);display:flex;
     </div>
     <div>
       <h2>Around Chatham</h2>
-      <p>A quiet, private lakeside setting, right by the bike trail.</p>
+      <p>A quiet, private lakeside setting, right by the bike trail. Times are approximate.</p>
       <ul class="dist" id="dist"></ul>
     </div>
   </div>
@@ -220,7 +220,7 @@ footer{padding:28px max(5vw,16px);font-size:14px;color:var(--soft);display:flex;
     <h2>Rates &amp; booking</h2>
     <p>Summer weeks book early. Email us with your dates and group size and we'll get back to you with availability.</p>
     <div class="stay">
-      <div><b><span class="blank">$ —</span></b>Weekly summer rate</div>
+      <div><b>$1,450</b>Weekly summer rate</div>
       <div><b>5 nights</b>Minimum stay. Long weekends are sometimes possible, so just ask.</div>
       <div><b>10% off</b>Stays of 14 nights or longer</div>
     </div>
@@ -265,11 +265,11 @@ const hl=[
  ["Outdoor shower","The best way to come home from the beach."]
 ];
 const rooms=[["Bedroom 1","1 queen, 1 single"],["Bedroom 2","1 queen"],["Bedroom 3","1 queen"],["Bedroom 4","2 singles"],["Bedroom 5","1 queen, 2 singles"]];
-const dist=[["Cape Cod bike trail","right nearby",.3],["Public tennis courts","1 mile",1],["Main Street, Chatham","about 2 miles",2],["Chatham beaches","3 miles",3],["Orleans ocean beaches","10 miles",10]];
+const dist=[["Cape Cod bike trail","2 min walk",2],["Public tennis courts","3 min drive",3],["Main Street, Chatham","5 min drive",5],["Chatham beaches","8 min drive",8],["Orleans ocean beaches","20 min drive",20]];
 const $=id=>document.getElementById(id);
 $("hl").innerHTML=hl.map(([t,d])=>`<div><h3>${t}</h3><p>${d}</p></div>`).join("");
 $("rooms").innerHTML=rooms.map(([a,b])=>`<li><span>${a}</span><span>${b}</span></li>`).join("");
-$("dist").innerHTML=dist.map(([a,b,m])=>`<li><div class="row"><span>${a}</span><span>${b}</span></div><div class="bar"><i style="width:${Math.max(3,m*10)}%"></i></div></li>`).join("");
+$("dist").innerHTML=dist.map(([a,b,m])=>`<li><div class="row"><span>${a}</span><span>${b}</span></div><div class="bar"><i style="width:${m/20*100}%"></i></div></li>`).join("");
 $("gallery").innerHTML=photos.map(([f,a],i)=>`<button data-i="${i}" aria-label="Open photo: ${a}"><img src="img/${f}.jpg" alt="${a}" loading="lazy"></button>`).join("");
 
 const lb=$("lb");let cur=0;
