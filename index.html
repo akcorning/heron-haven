@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Heron Haven, Chatham</title>
-<meta name="description" content="Heron Haven: a lakefront family home on Lover's Lake in Chatham, Cape Cod, with a private dock and sandy beach. Sleeps 10.">
+<title>Heron Haven on Lovers Lake</title>
+<meta name="description" content="Heron Haven: a lakefront family home on Lovers Lake in Chatham, Cape Cod, with a private dock and sandy beach. Sleeps 10.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Lato:wght@400;700&display=swap" rel="stylesheet">
@@ -48,11 +48,13 @@ header p{color:var(--soft);font-size:18px;margin:0 0 clamp(28px,4vw,44px)}
 .list{list-style:none;padding:0;margin:0}
 .list li{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--line)}
 .list li:first-child{border-top:1px solid var(--line)}
+.list li span:first-child{flex:0 0 auto;max-width:55%}
 .list li span:last-child{color:var(--soft);text-align:right}
 .feat{columns:2 260px;column-gap:48px;padding-left:1.1em;margin:0}
 .feat li{margin-bottom:.5em;break-inside:avoid}
 
 /* gallery */
+.ghead{font-size:20px;font-weight:700;margin:36px 0 12px}.ghead:first-child{margin-top:0}
 .gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
 @media(max-width:700px){.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .gallery button{padding:0;border:0;background:none;cursor:zoom-in}
@@ -97,16 +99,16 @@ footer{margin-top:clamp(56px,8vw,96px);border-top:1px solid var(--line);padding:
 </nav>
 
 <header id="top">
-  <h1>Heron Haven</h1>
-  <p>A lakefront home on Lover's Lake · Chatham, Cape Cod</p>
-  <img class="hero" src="img/05.jpg" alt="Deck with lounge chairs under the trees, looking out to Lover's Lake">
+  <h1>Heron Haven on Lovers Lake</h1>
+  <p>A lakefront family home · Chatham, Cape Cod</p>
+  <img class="hero" src="img/01.jpg" alt="Sunset over Lovers Lake from the private dock">
 </header>
 
 <section>
   <div class="narrow">
     <p class="facts">10 guests · 5 bedrooms · 9 beds · 3.5 baths</p>
-    <p>Our spacious lakefront family home has room for big families and groups, with lake views from the open living space, a gourmet kitchen and a waterfront made for lazy, sunny days.</p>
-    <p>Fish, swim or launch a kayak from the private dock and sandy beach, then rinse off in the outdoor shower. When it rains there's a lower level with ping pong, foosball, board games and a treadmill. Fast wifi, air conditioning and desk setups in three bedrooms make it easy to work remotely too.</p>
+    <p>The lake is the heart of this house. The water is lovely and refreshing to swim in, herons sometimes wade along the shore, and the sunsets from the dock are always amazing. Our favorite part of the day is the end of it: a last swim, then cocktails and happy hour in the quiet backyard as the light goes gold over the water.</p>
+    <p>Inside there's plenty of room for big families and groups, with lake views from the open living space, a well-equipped kitchen and a screened porch. Downstairs is a game room with ping pong, foosball and board games, plus a corner for yoga with mats, weights and a treadmill. Fast wifi, air conditioning and desks in three bedrooms make it easy to work remotely too.</p>
     <p class="muted center" style="margin-top:1.5em">Rated 4.93 out of 5 by 28 guests on Airbnb</p>
   </div>
 </section>
@@ -114,7 +116,7 @@ footer{margin-top:clamp(56px,8vw,96px);border-top:1px solid var(--line);padding:
 <section id="photos">
   <div class="wide">
     <h2>Photos</h2>
-    <div class="gallery" id="gallery"></div>
+    <div id="gallery"></div>
   </div>
 </section>
 
@@ -141,11 +143,14 @@ footer{margin-top:clamp(56px,8vw,96px);border-top:1px solid var(--line);padding:
     <ul class="feat">
       <li>Private dock and sandy beach</li>
       <li>Lake views throughout</li>
-      <li>Gourmet kitchen and grill</li>
+      <li>Well-equipped kitchen and grill</li>
       <li>Screened porch and large deck</li>
       <li>Outdoor shower</li>
       <li>Rafts and lawn games</li>
       <li>Game room with ping pong and foosball</li>
+      <li>Yoga area with mats, weights and a treadmill</li>
+      <li>Washer and dryer</li>
+      <li>Off-street parking for four cars</li>
       <li>Air conditioning and fast wifi</li>
       <li>Desk setups in three bedrooms</li>
     </ul>
@@ -170,11 +175,13 @@ footer{margin-top:clamp(56px,8vw,96px);border-top:1px solid var(--line);padding:
   <div class="narrow">
     <h2>Rates</h2>
     <ul class="list">
-      <li><span>Weekly summer rate</span><span>$1,450</span></li>
+      <li><span>Summer rate</span><span>$1,450 per night</span></li>
       <li><span>Minimum stay</span><span>5 nights</span></li>
       <li><span>Stays of 14 nights or more</span><span>10% off</span></li>
+      <li><span>Massachusetts rental tax</span><span>14.45%, not included</span></li>
+      <li><span>Payment</span><span>Half at booking, the rest one month before</span></li>
     </ul>
-    <p class="muted" style="margin-top:14px">Long weekends are sometimes possible, so just ask. Please bring your own sheets and towels.</p>
+    <p class="muted" style="margin-top:14px">Long weekends are sometimes possible, so just ask. No smoking, please. Bring your own sheets and towels.</p>
   </div>
 </section>
 
@@ -187,25 +194,24 @@ footer{margin-top:clamp(56px,8vw,96px);border-top:1px solid var(--line);padding:
   </div>
 </section>
 
-<footer>Heron Haven · Lover's Lake · Chatham, Massachusetts</footer>
+<footer>Heron Haven · Lovers Lake · Chatham, Massachusetts</footer>
 
 <script>
 {
-const photos=[
- ["01","Sunset over the lake from the dock"],["02","Pink sunset through the trees"],["03","Lake at dusk"],["04","Sunlit lake through the trees"],
- ["05","Deck with lounge chairs facing the lake"],["06","Front of the house"],["07","Living room"],["08","Open living and dining room"],
- ["09","Kitchen"],["10","Kitchen and breakfast bar with lake view"],["11","Entry and stairs"],["12","Screened porch with lake view"],
- ["13","Patio and flower beds"],["14","Bedroom with lake view"],["15","Queen bedroom"],["16","Bedroom with twin beds"],
- ["17","Bedroom"],["18","Upstairs bedroom"],["25","Bedroom with two pink twin beds"],["19","Bathroom"],["20","Game room with ping pong and foosball"],
- ["21","Outdoor shower"],["22","Powder room"],["23","Games and puzzles"],["24","Back of the house"]
+const groups=[
+ ["Outside and the lake",[["01","Sunset over the lake from the dock"],["02","Pink sunset through the trees"],["03","Lake at dusk"],["04","Sunlit lake through the trees"],["05","Deck with lounge chairs facing the lake"],["06","Front of the house"],["24","Back of the house"],["13","Patio and flower beds"],["21","Outdoor shower"]]],
+ ["Living spaces",[["08","Open living and dining room"],["07","Living room"],["09","Kitchen"],["10","Kitchen and breakfast bar with lake view"],["12","Screened porch with lake view"],["11","Entry and stairs"],["20","Game room with ping pong and foosball"]]],
+ ["Bedrooms and baths",[["14","Bedroom with lake view"],["15","Queen bedroom"],["16","Bedroom with twin beds"],["17","Bedroom"],["18","Upstairs bedroom"],["25","Bedroom with two pink twin beds"],["19","Bathroom"],["22","Powder room"]]]
 ];
+const photos=groups.flatMap(g=>g[1]);
 const rooms=[["Bedroom 1","1 queen, 1 single"],["Bedroom 2","1 queen"],["Bedroom 3","1 queen"],["Bedroom 4","2 singles"],["Bedroom 5","1 queen, 2 singles"]];
 const dist=[["Cape Cod bike trail","2 min walk"],["Public tennis & pickleball courts","3 min drive"],["Main Street, Chatham","5 min drive"],["Chatham beaches","8 min drive"],["Orleans ocean beaches","20 min drive"]];
 const $=id=>document.getElementById(id);
 const li=([a,b])=>`<li><span>${a}</span><span>${b}</span></li>`;
 $("rooms").innerHTML=rooms.map(li).join("");
 $("dist").innerHTML=dist.map(li).join("");
-$("gallery").innerHTML=photos.map(([f,a],i)=>`<button data-i="${i}" aria-label="Open photo: ${a}"><img src="img/${f}.jpg" alt="${a}" loading="lazy"></button>`).join("");
+let k=0;
+$("gallery").innerHTML=groups.map(([h,ps])=>`<h3 class="ghead">${h}</h3><div class="gallery">${ps.map(([f,a])=>`<button data-i="${k++}" aria-label="Open photo: ${a}"><img src="img/${f}.jpg" alt="${a}" loading="lazy"></button>`).join("")}</div>`).join("");
 
 const lb=$("lb");let cur=0;
 const show=i=>{cur=(i+photos.length)%photos.length;const[f,a]=photos[cur];$("lbImg").src=`img/${f}.jpg`;$("lbImg").alt=a;$("lbCount").textContent=`${cur+1} of ${photos.length}`};
